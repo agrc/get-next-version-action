@@ -17,7 +17,7 @@ jobs:
           show-progress: false
 
       - name: 📦 Setup PNPM
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 11
 
@@ -46,7 +46,7 @@ jobs:
           show-progress: false
 
       - name: 📦 Setup PNPM
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 11
 
@@ -81,7 +81,7 @@ jobs:
           fetch-depth: 0
 
       - name: 📦 Setup PNPM
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 11
 
@@ -124,7 +124,7 @@ jobs:
       contents: write
     steps:
       - name: 🪙 Convert token
-        uses: actions/create-github-app-token@v3.2.0
+        uses: actions/create-github-app-token@v3.5.0
         id: generate_token
         with:
           client-id: ${{ secrets.UGRC_RELEASE_BOT_APP_ID }}
@@ -138,7 +138,7 @@ jobs:
           show-progress: false
 
       - name: 📦 Setup PNPM
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 11
 
